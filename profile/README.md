@@ -1,11 +1,24 @@
-<p align="center"><img src="hopover-logo.svg" alt="HopOver" width="140" height="140"></p>
+<p align="center">
+  <img src="hopover-logo.svg" alt="HopOver" width="140" height="140">
+</p>
 
 <h1 align="center">HopOver</h1>
 
-**Free app for local clubs and meetups**, starting in Vilnius, Lithuania. Find runs, hikes, board games, language cafés and more near you, or bring your club over. Every feature is free, with no ads and no data selling.
+<p align="center">
+  <b>Free app for local clubs and meetups</b>, starting in Vilnius, Lithuania.<br>
+  Runs, hikes, board games, language cafés and more. Every feature free, no ads, no data selling.
+</p>
 
-- **Website:** [hopoverapp.com](https://hopoverapp.com)
-- **Web app:** [app.hopoverapp.com](https://app.hopoverapp.com), in any browser
-- **iPhone:** [App Store](https://apps.apple.com/lt/app/hopover-clubs-meetups/id6846373863) (Lithuania and India)
-- **Android:** direct download from [get.hopoverapp.com](https://get.hopoverapp.com) ([releases](https://github.com/hopOverApp/hopover-android/releases))
-- **Contact:** hello@hopoverapp.com
+<p align="center">
+  <a href="https://hopoverapp.com"><b>Website</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://app.hopoverapp.com"><b>Web app</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/lt/app/hopover-clubs-meetups/id6846373863"><b>iPhone</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://get.hopoverapp.com"><b>Android</b></a>
+</p>
+
+<p align="center">
+  <sub>iPhone: App Store in Lithuania and India · Android: direct download (<a href="https://github.com/hopOverApp/hopover-android/releases">releases</a>) · Contact: hello@hopoverapp.com</sub>
+</p>
