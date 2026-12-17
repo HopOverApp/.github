@@ -1,6 +1,6 @@
-<img src="hopover-icon.png" alt="HopOver" width="96" height="96" align="right">
+<p align="center"><img src="hopover-logo.svg" alt="HopOver" width="140" height="140"></p>
 
-# HopOver
+<h1 align="center">HopOver</h1>
 
 **Free app for local clubs and meetups**, starting in Vilnius, Lithuania. Find runs, hikes, board games, language cafés and more near you, or bring your club over. Every feature is free, with no ads and no data selling.
 
